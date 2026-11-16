@@ -14,7 +14,7 @@
   "includeRuleDocumentation": false,
   "languageVersion": "STROOM_QL_VERSION_0_1",
   "name": "T1590 - SuspiciousDNSQueryforIPLookupServiceAPIs",
-  "description": "Detects DNS queries for IP lookup services such as \"api.ipify.org\" originating from a non browser process.\n\nLevel: medium\n\nStatus: test\n\nFalse Positives:\n- Legitimate usage of IP lookup services such as ipify API\n\nReferences:\n- https://www.binarydefense.com/analysis-of-hancitor-when-boring-begets-beacon\n- https://twitter.com/neonprimetime/status/1436376497980428318\n- https://www.trendmicro.com/en\\_us/research/23/e/managed-xdr-investigation-of-ducktail-in-trend-micro-vision-one.html\n\nTags:\n- attack.reconnaissance\n- attack.t1590\n\nSource Sigma rule author(s):\n- Brandon George (blog post)\n- Thomas Patzke\n\nSource Sigma rule: dns\\_query\\_win\\_susp\\_external\\_ip\\_lookup.yml",
+  "description": "Detects DNS queries for IP lookup services such as \"api.ipify.org\" originating from a non browser process.\n\nLevel: medium\n\nStatus: test\n\nFalse Positives:\n- Legitimate usage of IP lookup services such as ipify API\n\nReferences:\n- https://web.archive.org/web/20230129100828/https://www.binarydefense.com/analysis-of-hancitor-when-boring-begets-beacon\n- https://twitter.com/neonprimetime/status/1436376497980428318\n- https://www.trendmicro.com/en\\_us/research/23/e/managed-xdr-investigation-of-ducktail-in-trend-micro-vision-one.html\n\nTags:\n- attack.reconnaissance\n- attack.t1590\n\nSource Sigma rule author(s):\n- Brandon George (blog post)\n- Thomas Patzke\n\nSource Sigma rule: dns\\_query\\_win\\_susp\\_external\\_ip\\_lookup.yml",
   "notifications": [
     {
       "destination": {
